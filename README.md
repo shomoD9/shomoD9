@@ -1,29 +1,34 @@
 # Soumadip De (Shomo)
 
-I build tools for coding agents and release them one at a time.
+**I build agents and agentic infrastructure.** I'm a product manager with four years of experience building data and AI platform products and developer tools for enterprises.
 
-I'm a product manager building AI and data platform products for enterprises. I'm based in India.
+[shomo.dev](https://shomo.dev) · [LinkedIn](https://www.linkedin.com/in/shomodip) · [letters@shomodip.com](mailto:letters@shomodip.com)
 
-On my own time I build State Machines: open-source plugins that let Claude Code do one kind of work from start to finish. Design Machine is out now. The rest come out as each one is ready. How many people use them is public on the [numbers page](https://shomo.dev/numbers).
+## What I built as a Product Manager at The Modern Data Company
 
-## Machines
+- **An AI assistant for data developers.** It asks the developer about the business problem and writes a plan for them to approve. Then it builds the data product and checks it. Onboarding fell from about four weeks to one. [Documentation](https://v2.dataos.info/build/get-started/build-journey-with-ai)
+- **DataOS MCP.** It lets agents like Claude, Cursor and Codex find, query and explain a company's data. Every answer links to where it came from and says whether that data has a problem. [Documentation](https://v2.dataos.info/consume/consume-with-ai/overview)
+- **DataOS Ontology.** It tells an agent what a company's business words mean, so the agent knows where to look. Answers to complex analytical questions are 72% more accurate, compared with plugging the agent straight into the data warehouse.
+- **Context Layer APIs.** Data discovery, lineage and recommendations, for people and for agents. 2x faster discovery. [Documentation](https://v2.dataos.info/build/understand/explore-data/datasets)
+- **DataOS CLI 2.0.** The platform's command line, with an improved command tree. 60% fewer UI visits by developers. [Documentation](https://dataos.info/interfaces/cli/command_reference/)
+- **Data quality engine.** Data developers declare checks in YAML, and the platform runs them. 50% fewer incidents on new data products. [Documentation](https://dataos.info/resources/stacks/soda/#defining-soda-checks)
+- **Data Product Insights.** Shows what each data product costs, who uses it and what it gives back. Used to keep, retire or resize data products.
 
-- [Design Machine](https://github.com/shomoD9/design-machine): a Claude Code plugin that makes finished graphics with exact text, such as posters, thumbnails, covers and carousels. You review each round on a sheet.
+## Personal projects
 
-Next, as each is ready: Skill Climb, Relay Machine, Transcript Doctor, Prose Machine and the Project Canvas plugin.
+Products and toolsets built on my own time, weekend projects, etc.
 
-## Other projects
-
-- [parseleaf](https://www.npmjs.com/package/parseleaf) ([GitHub](https://github.com/shomoD9/parseleaf)): turns books into context an AI can read.
+- [Design Machine](https://github.com/shomoD9/design-machine): a Claude Code plugin that makes finished graphics with exact text, such as posters, thumbnails, covers and carousels. [See it](https://design.statemachines.app/)
+- [Parseleaf](https://github.com/shomoD9/parseleaf): turns books into context an AI can read. 490+ npm downloads.
+- [YouTube research CLI](https://github.com/shomoD9/youtube-research): collects YouTube search, channel, comment and autocomplete data for research.
 - [d-stack](https://github.com/shomoD9/d-stack): a skill stack for Claude Code and Codex, for knowledge work.
+- In development: Relay Machine splits work between Claude Code and Codex. Note Machine keeps daily notes. Convert Machine converts and shrinks files on a Mac.
 
 ## Writing
 
-- [The Artificer](https://windsofcontext.substack.com/): my newsletter, a builder's log of making these machines.
-- [Armchair Descending](https://www.youtube.com/@armchairdescending): video essays on YouTube.
-- [How Enterprise Ontologies Fail, And How to Stop It](https://www.moderndata101.com/blogs/how-enterprise-ontologies-fail-and-how-to-stop-it), Modern Data 101, June 2026.
-- [How Ontology Addresses the Challenges of Vector Embeddings](https://www.moderndata101.com/blogs/how-ontology-solves-vector-embedding-challenges), Modern Data 101, June 2026.
+- [The Epistemic Bottleneck in AI-Era Product Management](https://windsofcontext.substack.com/p/the-epistemic-bottleneck-in-ai-era), The Artificer, December 2026
+- [How Enterprise Ontologies Fail, And How to Stop It](https://www.moderndata101.com/blogs/how-enterprise-ontologies-fail-and-how-to-stop-it), Modern Data 101, June 2026
+- [How Ontology Addresses the Challenges of Vector Embeddings](https://www.moderndata101.com/blogs/how-ontology-solves-vector-embedding-challenges), Modern Data 101, June 2026
+- [The Attention Tax Bracket](https://www.lesswrong.com/posts/bwSvAKfWZictsp2Xs/the-attention-tax-bracket), LessWrong, September 2025
 
-## Find me
-
-[shomo.dev](https://shomo.dev) · [YouTube](https://www.youtube.com/@armchairdescending) · [LinkedIn](https://www.linkedin.com/in/shomodip) · [letters@shomodip.com](mailto:letters@shomodip.com)
+I publish [The Artificer](https://windsofcontext.substack.com/), my devlog newsletter, and Armchair Descending, essays and commentary on [YouTube](https://www.youtube.com/@armchairdescending) and [Substack](https://armchairdescending.substack.com/) (78K+ views, 969 subscribers).
