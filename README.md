@@ -2,7 +2,7 @@
 
 **I build agents and agentic infrastructure.** I'm a product manager with four years of experience building data and AI platform products and developer tools for enterprises.
 
-[shomo.dev](https://shomo.dev) · [LinkedIn](https://www.linkedin.com/in/shomodip) · [letters@shomodip.com](mailto:letters@shomodip.com)
+[shomo.dev](https://shomo.dev) · [LinkedIn](https://www.linkedin.com/in/shomodip) · [hi@shomo.dev](mailto:hi@shomo.dev)
 
 ## What I built as a Product Manager at The Modern Data Company
 
