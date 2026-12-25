@@ -21,10 +21,11 @@ The videos are recreations with sample data.
 Products and toolsets built on my own time, weekend projects, etc.
 
 - [Design Machine](https://github.com/shomoD9/design-machine): a Claude Code plugin that makes finished graphics with exact text, such as posters, thumbnails, covers and carousels. [See it](https://design.statemachines.app/)
+- [Smelter](https://github.com/shomoD9/smelter): a free Mac app that converts and shrinks video, audio, images and PDFs. [See it](https://statemachines.app/smelter)
 - [Parseleaf](https://github.com/shomoD9/parseleaf): turns books into context an AI can read. 490+ npm downloads.
 - [YouTube research CLI](https://github.com/shomoD9/youtube-research): collects YouTube search, channel, comment and autocomplete data for research.
 - [d-stack](https://github.com/shomoD9/d-stack): a skill stack for Claude Code and Codex, for knowledge work.
-- In development: Relay Machine splits work between Claude Code and Codex. Note Machine keeps daily notes. Convert Machine converts and shrinks files on a Mac.
+- In development: Relay Machine splits work between Claude Code and Codex. Note Machine keeps daily notes.
 
 ## Writing
 
