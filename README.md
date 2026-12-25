@@ -6,13 +6,15 @@
 
 ## What I built as a Product Manager at The Modern Data Company
 
-- **An AI assistant for data developers.** It asks the developer about the business problem and writes a plan for them to approve. Then it builds the data product and checks it. Onboarding fell from about four weeks to one. [Documentation](https://v2.dataos.info/build/get-started/build-journey-with-ai)
-- **DataOS MCP.** It lets agents like Claude, Cursor and Codex find, query and explain a company's data. Every answer links to where it came from and says whether that data has a problem. [Documentation](https://v2.dataos.info/consume/consume-with-ai/overview)
-- **DataOS Ontology.** It tells an agent what a company's business words mean, so the agent knows where to look. Answers to complex analytical questions are 72% more accurate, compared with plugging the agent straight into the data warehouse.
+The videos are recreations with sample data.
+
+- **An AI assistant for data developers.** It asks the developer about the business problem and writes a plan for them to approve. Then it builds the data product and checks it. Onboarding fell from about four weeks to one. [Video](https://shomo.dev/work/ai-assistant) · [Documentation](https://v2.dataos.info/build/get-started/build-journey-with-ai)
+- **DataOS MCP.** It lets agents like Claude, Cursor and Codex find, query and explain a company's data. Every answer links to where it came from and says whether that data has a problem. [Video](https://shomo.dev/work/mcp) · [Documentation](https://v2.dataos.info/consume/consume-with-ai/overview)
+- **DataOS Ontology.** It tells an agent what a company's business words mean, so the agent knows where to look. Answers to complex analytical questions are 72% more accurate, compared with plugging the agent straight into the data warehouse. [Video](https://shomo.dev/work/ontology)
 - **Context Layer APIs.** Data discovery, lineage and recommendations, for people and for agents. 2x faster discovery. [Documentation](https://v2.dataos.info/build/understand/explore-data/datasets)
 - **DataOS CLI 2.0.** The platform's command line, with an improved command tree. 60% fewer UI visits by developers. [Documentation](https://dataos.info/interfaces/cli/command_reference/)
 - **Data quality engine.** Data developers declare checks in YAML, and the platform runs them. 50% fewer incidents on new data products. [Documentation](https://dataos.info/resources/stacks/soda/#defining-soda-checks)
-- **Data Product Insights.** Shows what each data product costs, who uses it and what it gives back. Used to keep, retire or resize data products.
+- **Data Product Insights.** Shows what each data product costs, who uses it and what it gives back. Used to keep, retire or resize data products. [Video](https://shomo.dev/work/insights)
 
 ## Personal projects
 
