@@ -20,9 +20,9 @@ The videos are recreations with sample data.
 
 Products and toolsets built on my own time, weekend projects, etc.
 
-- [Desma](https://github.com/shomoD9/desma): a free Mac app where people and their agents make designs together, such as posters, slides, covers and whole brands. [See it](https://statemachines.app/desma)
+- [Desma](https://github.com/shomoD9/design-machine): free, local and blazingly fast graphic design toolset for you and your agent. [See it](https://statemachines.app/desma)
 - [Relay Machine](https://github.com/shomoD9/relay-machine): splits work between Claude Code and Codex.
-- [Smelter](https://github.com/shomoD9/smelter): a free Mac app that converts and shrinks video, audio, images and PDFs. [See it](https://statemachines.app/smelter)
+- [Smelter](https://github.com/shomoD9/smelter): free, local and blazingly fast converter for video, audio, images and PDFs. [See it](https://statemachines.app/smelter)
 - [Parseleaf](https://github.com/shomoD9/parseleaf): turns books into context an AI can read. 490+ npm downloads.
 - [YouTube research CLI](https://github.com/shomoD9/youtube-research): collects YouTube search, channel, comment and autocomplete data for research.
 - [d-stack](https://github.com/shomoD9/d-stack): a skill stack for Claude Code and Codex, for knowledge work.
